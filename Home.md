@@ -1,4 +1,4 @@
-## Welcome to the code-travel-adventures.github.io wiki!
+## Welcome to the code-travel-adventures wiki!
 
 ### Prerequisites
 Install these stuff:
