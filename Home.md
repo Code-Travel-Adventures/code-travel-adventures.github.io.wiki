@@ -5,8 +5,8 @@ Install these stuff:
 
 * [Jekyll](http://jekyllrb.com/docs/installation/) 
 * [Rake](http://rake.rubyforge.org/) (Used for publishing to gh-pages)
-* [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * [Bower](http://bower.io/) (Used for installing front-end assets)
+* [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ### FAQ
 #### Are we using github pages for organizations, users or projects?
