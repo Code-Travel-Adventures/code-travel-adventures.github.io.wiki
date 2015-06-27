@@ -41,5 +41,7 @@ Please do test your changes first by running `jekyll serve` before pushing your 
 Currently, github only supports a [limited amount of plugins](https://help.github.com/articles/using-jekyll-plugins-with-github-pages/), other jekyll plugins found on this [page](http://jekyllrb.com/docs/plugins/) might only work locally and may fail on production. To prevent this from happening, we only put the generated files on `master` while the entire jekyll blog is in the `gh-pages` branch. 
 
 Read more about it:
+
 [Plugins are disabled during deployment to github pages](https://github.com/jekyll/jekyll/issues/325)
+
 [Using Jekyll plugins on GitHub Pages](http://ixti.net/software/2013/01/28/using-jekyll-plugins-on-github-pages.html)
