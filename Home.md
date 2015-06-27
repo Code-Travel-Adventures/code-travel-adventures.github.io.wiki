@@ -6,6 +6,7 @@ Install these stuff:
 * [Jekyll](http://jekyllrb.com/docs/installation/) 
 * [Rake](http://rake.rubyforge.org/)
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+* [Bower](http://bower.io/)
 
 ### FAQ
 #### Are we using github pages for organizations, users or projects?
