@@ -5,7 +5,7 @@ Install these stuff:
 
 * [Jekyll](http://jekyllrb.com/docs/installation/) 
 * [Rake](http://rake.rubyforge.org/) (Used for publishing to gh-pages)
-* [Bower](http://bower.io/) (Used for installing front-end assets)
+* [Bower](http://bower.io/) (Used for managing front-end assets)
 * [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 ### FAQ
