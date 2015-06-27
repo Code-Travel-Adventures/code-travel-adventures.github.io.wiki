@@ -42,6 +42,5 @@ Currently, github only supports a [limited amount of plugins](https://help.githu
 
 Read more about it:
 
-[Plugins are disabled during deployment to github pages](https://github.com/jekyll/jekyll/issues/325)
-
-[Using Jekyll plugins on GitHub Pages](http://ixti.net/software/2013/01/28/using-jekyll-plugins-on-github-pages.html)
+* [Plugins are disabled during deployment to github pages](https://github.com/jekyll/jekyll/issues/325)
+* [Using Jekyll plugins on GitHub Pages](http://ixti.net/software/2013/01/28/using-jekyll-plugins-on-github-pages.html)
