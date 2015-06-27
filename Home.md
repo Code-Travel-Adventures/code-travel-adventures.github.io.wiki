@@ -13,6 +13,11 @@ Install these stuff:
 - We are using github pages for organizations. This would mean that whatever stuff gets pushed to the master branch will appear in the public website.
 
 #### How do I run this thing?
+make sure you're on `gh-pages` branch.
+```
+git checkout gh-pages
+```
+To run:
 ```
 jekyll serve
 ```
