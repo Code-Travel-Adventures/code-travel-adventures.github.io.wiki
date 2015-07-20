@@ -1,10 +1,9 @@
-1. Go to [gh-pages new-post link](https://github.com/Code-Travel-Adventures/code-travel-adventures.github.io/new/gh-pages/_posts)
+1.  Go to [gh-pages new-post link](https://github.com/Code-Travel-Adventures/code-travel-adventures.github.io/new/gh-pages/_posts)
 
-2. Add a file name with format `yyyy-mm-dd-title-city-country.md`. *Make sure to end the file name with `.md` *
+2.  Add a file name with format `yyyy-mm-dd-title-city-country.md`. *Make sure to end the file name with `.md` *
 
-3. Copy the template below:
-
-```
+3.  Copy the template below:
+  ```
 ---
 layout: post
 title: [Title] - [City] - [Country]
@@ -49,9 +48,8 @@ Add some references/links:
   - [Click here 2](http://link.com)
   - [Click here 3](http://link.com)
 
+  ```
 
-```
+4.  Check how your post will be displayed via `Preview Changes`
 
-4. Check how your post will be displayed via `Preview Changes`
-
-5. Save your post by clicking the `Commit changes` button
+5.  Save your post by clicking the `Commit changes` button
